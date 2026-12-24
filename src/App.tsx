@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import logoUrl from './assets/logo.png'
 import heroBgUrl from './assets/hero_bg.png'
 import aboutUsUrl from './assets/about_us.png'
@@ -251,6 +252,7 @@ function App() {
           </div>
         </footer>
       </main>
+      <Analytics />
     </div>
   )
 }
